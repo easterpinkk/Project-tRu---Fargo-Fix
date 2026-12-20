@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="$(TModLoaderPath)\tMLMod.targets" Condition="'$(TModLoaderPath)' != ''" />
+  <Import Project="..\tModLoader.targets" Condition="'$(TModLoaderPath)' == ''" />
+  <PropertyGroup>
+    <AssemblyName>ProjectTRUFargoBypass</AssemblyName>
+  </PropertyGroup>
+</Project>

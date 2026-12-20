@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.tmod
+*.log
+*.bak
+*.zip
+.release/
+workshop.json
+publish.vdf
+Thumbs.db
+Desktop.ini

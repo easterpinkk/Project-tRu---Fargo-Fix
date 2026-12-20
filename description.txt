@@ -1,0 +1,18 @@
+ProjectRu - Fargo Fix
+
+Исправление совместимости Project tRU и Fargo's Souls 2.0.
+Отключает устаревшую интеграцию и перевод Fargo's внутри Project tRU,
+сохраняя встроенную русскую локализацию Fargo's и переводы остальных модов.
+
+Включите вместе с Project tRU, Fargo's Souls и Fargo's Mutant и перезагрузите моды.
+Для удаления отключите этот мод и снова перезагрузите моды.
+Проверенная связка: Project tRU 3.2.1.157, Fargo's Souls 2.0.0.2,
+tModLoader 2026.10.3.1 / Terraria 1.4.4.9.
+После обновления Project tRU совместимость нужно проверить повторно.
+Независимый патч; не является официальным модом Project tRU или Fargo's.
+
+Compatibility fix for Project tRU and Fargo's Souls 2.0.
+Disables Project tRU's outdated Fargo integration and translation files,
+preserving Fargo's built-in Russian localization and other Project tRU translations.
+Enable alongside Project tRU, Fargo's Souls and Fargo's Mutant, then reload mods.
+Unofficial community patch. Compatibility with other versions requires verification.

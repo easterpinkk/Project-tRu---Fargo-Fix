@@ -1,0 +1,7 @@
+displayName = ProjectRu - Fargo Fix
+author = EasterPink
+version = 1.0.1
+homepage = https://github.com/easterpinkk/Project-tRu---Fargo-Fix
+side = NoSync
+sortBefore = CalamityRuTranslate
+buildIgnore = *.csproj, *.ps1, *.md, verification*.txt, docs/*, art/*, bin/*, obj/*

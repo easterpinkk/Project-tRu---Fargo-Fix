@@ -1,0 +1,28 @@
+name: Ошибка / Bug report
+description: Проблема с совместимостью Project tRU и Fargo’s / Report a compatibility problem.
+title: "[Bug] "
+body:
+  - type: textarea
+    id: versions
+    attributes:
+      label: Версии / Versions
+      description: tModLoader, Project tRU, Fargo’s Souls, Fargo’s Mutant, ProjectRu - Fargo Fix.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Как воспроизвести / Steps to reproduce
+      description: Что произошло и что ожидалось? / What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Другие моды / Other enabled mods
+  - type: textarea
+    id: logs
+    attributes:
+      label: Журнал / Log excerpt
+      description: Фрагмент client.log с ошибкой. Удалите личные данные. / Relevant client.log excerpt; remove unrelated personal data.
+      render: text

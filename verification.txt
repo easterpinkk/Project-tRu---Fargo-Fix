@@ -1,0 +1,17 @@
+[01:22:29.713] [Main Thread/INFO] [ProjectTRUFargoBypass]: Fargo bypass active for Project tRU 3.2.1.156: 22 legacy types excluded; Fargo translation files blocked.
+[01:22:36.422] [Main Thread/INFO] [SelfTest]: PASS: both Fargo mods remain loaded
+[01:22:36.422] [Main Thread/INFO] [SelfTest]: PASS: Fargo hidden only from Project tRU getters
+[01:22:36.422] [Main Thread/INFO] [SelfTest]: PASS: legacy Fargo integration classes excluded
+[01:22:36.422] [Main Thread/INFO] [SelfTest]: PASS: legacy Fargo systems not autoloaded
+[01:22:36.422] [Main Thread/INFO] [SelfTest]: PASS: Calamity integration preserved
+[01:22:36.422] [Main Thread/INFO] [SelfTest]: PASS: both old Fargo localization files rejected
+[01:22:36.422] [Main Thread/INFO] [SelfTest]: PASS: vanilla localization filter retains original result
+[01:22:36.423] [Main Thread/INFO] [SelfTest]: PASS: unload restores original getters
+[01:22:36.423] [Main Thread/INFO] [SelfTest]: PASS: unload restores complete type list
+[01:22:36.423] [Main Thread/INFO] [SelfTest]: PASS: unload restores original localization predicate
+[01:22:36.425] [Main Thread/INFO] [ProjectTRUFargoBypass]: Fargo bypass active for Project tRU 3.2.1.156: 22 legacy types excluded; Fargo translation files blocked.
+[01:22:36.425] [Main Thread/INFO] [SelfTest]: PASS: hooks reinstall after unload
+[01:22:37.058] [Main Thread/INFO] [SelfTest]: PASS: native Fargo Russian text survives language reload
+[01:22:37.058] [Main Thread/INFO] [SelfTest]: PASS: native text takes precedence over obsolete Project tRU text
+[01:22:37.058] [Main Thread/INFO] [SelfTest]: FARGO BYPASS SELF-TEST PASS
+[01:22:37.924] [Main Thread/INFO] [tML]: Mod Load Completed in 10358ms

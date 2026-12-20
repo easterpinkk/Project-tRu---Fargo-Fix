@@ -1,0 +1,29 @@
+ProjectRu - Fargo Fix 1.0.1 - release checks, 2026-12-20
+tModLoader 2026.10.3.1 / Terraria 1.4.4.9
+Project tRU 3.2.1.157, Fargowiltas 3.4.0.1, FargowiltasSouls 2.0.0.2
+Dependencies: DAYBREAK 2.4.1, FargoSeeds 1.0.2, FargowiltasMusic 0.1.8, Luminance 1.0.14
+
+Build: 0 errors, 0 warnings.
+Isolated dedicated-server load with Russian language and the patch enabled:
+[17:32:37.783] [Main Thread/INFO] [tML]: Sandboxing: ProjectTRUFargoBypass (ProjectRu - Fargo Fix) v1.0.1
+[17:32:37.819] [Main Thread/INFO] [tML]: Sandboxing: CalamityRuTranslate (Project tRU) v3.2.1.157
+[17:32:37.854] [Main Thread/INFO] [tML]: Sandboxing: Daybreak (DAYBREAK) v2.4.1
+[17:32:37.978] [Main Thread/INFO] [tML]: Sandboxing: FargoSeeds (Fargo's Best of Both Worlds) v1.0.2
+[17:32:38.006] [Main Thread/INFO] [tML]: Sandboxing: Fargowiltas (Fargo's Mutant Mod) v3.4.0.1
+[17:32:38.161] [Main Thread/INFO] [tML]: Sandboxing: FargowiltasMusic (Fargo's Music Mod) v0.1.8
+[17:32:38.174] [Main Thread/INFO] [tML]: Sandboxing: FargowiltasSouls (Fargo's Souls: Returnal) v2.0.0.2
+[17:32:39.017] [Main Thread/INFO] [tML]: Sandboxing: Luminance (Luminance) v1.0.14
+[17:32:39.253] [Main Thread/INFO] [ProjectTRUFargoBypass]: ProjectRu - Fargo Fix active for Project tRU 3.2.1.157: 21 legacy types excluded; Fargo translation files blocked.
+[17:32:46.005] [Main Thread/INFO] [tML]: Mod Load Completed in 8650ms
+
+Baseline: the same mods without this patch also complete dedicated-server loading.
+This does not establish client/UI compatibility without the patch.
+No world or player was loaded; no multiplayer session was tested.
+The isolated runner could not register .tmod file associations under its restricted token.
+That warning did not prevent mod loading.
+The full localization/hook assertions in verification.txt belong to version 1.0.
+They were not rerun by this smoke test.
+
+Final package including icons/homepage: compilation and packaging succeeded.
+[17:38:09.060] [Main Thread/INFO] [ProjectTRUFargoBypass]: ProjectRu - Fargo Fix active for Project tRU 3.2.1.157: 21 legacy types excluded; Fargo translation files blocked.
+[17:38:16.865] [Main Thread/INFO] [tML]: Mod Load Completed in 9690ms

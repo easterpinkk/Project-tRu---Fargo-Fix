@@ -1,0 +1,41 @@
+[h1]ProjectRu - Fargo Fix[/h1]
+[b]Fargo’s Souls 2.0 и Project tRU — со встроенным русским переводом Fargo’s.[/b]
+
+Неофициальный патч совместимости. Если устаревшая интеграция Fargo’s в Project tRU мешает загрузке обновлённого Fargo’s Souls, этот мод отключает её и сохраняет встроенную русскую локализацию Fargo’s. Переводы остальных модов от Project tRU продолжают работать.
+
+[h2]Что делает[/h2]
+[list]
+[*]Отключает старые классы интеграции Fargo’s в Project tRU.
+[*]Блокирует устаревший перевод Fargo’s из Project tRU.
+[*]Оставляет встроенный русский перевод Fargo’s.
+[*]Работает через перехваты в памяти; файлы других модов не изменяются.
+[/list]
+
+[h2]Как установить[/h2]
+[list]
+[*]Включите Project tRU, Fargo’s Souls, Fargo’s Mutant и их зависимости.
+[*]Подпишитесь на ProjectRu - Fargo Fix и включите его в tModLoader.
+[*]Перезагрузите моды. Выберите русский язык игры.
+[/list]
+Для удаления отключите патч и перезагрузите моды.
+
+[h2]Совместимость[/h2]
+Проверенная связка: [b]Project tRU 3.2.1.157 + Fargo’s Souls 2.0.0.2 + tModLoader 2026.10.3.1 / Terraria 1.4.4.9[/b].
+Патч использует внутренние методы Project tRU. После его обновления совместимость нужно проверить повторно. При отключённом Project tRU патч неактивен. Полноценная проверка мультиплеера отдельно не проводилась.
+
+[h2]Нашли проблему?[/h2]
+Укажите версии модов, описание проблемы и соответствующий фрагмент client.log в обсуждении или issue на GitHub.
+[url=https://github.com/easterpinkk/Project-tRu---Fargo-Fix]Исходники и сообщения об ошибках / Source and bug reports[/url]
+Если патч помог, расскажите о нём тем, кто столкнулся с тем же конфликтом.
+
+[h2]English[/h2]
+[b]Use Project tRU with Fargo’s Souls 2.0 and keep Fargo’s built-in Russian localization.[/b]
+
+This unofficial compatibility patch disables Project tRU’s outdated Fargo integration and translation files. Translations for other mods are preserved. Other mod files are not modified.
+
+Enable alongside Project tRU, Fargo’s Souls, Fargo’s Mutant and their dependencies, then reload mods. Disable and reload to uninstall.
+
+Tested combination: Project tRU 3.2.1.157, Fargo’s Souls 2.0.0.2, tModLoader 2026.10.3.1 / Terraria 1.4.4.9. Other versions require verification, especially after Project tRU updates. A full multiplayer session has not been tested separately.
+
+Previously named Project tRU: Fargo Bypass. Internal ID: ProjectTRUFargoBypass.
+Independent community patch, not an official release by the Project tRU or Fargo’s teams. Credit for the original mods and translations belongs to their authors.
